@@ -10,10 +10,14 @@ import static org.assertj.core.api.Assertions.*;
 class HigherOrderFunctionApplicationTest {
     @Autowired
     UserRepository userRepository;
+    @Autowired
+    UserRegisterService userRegisterService;
 
     @Test
     void contextLoads() {
         // assert
         assertThat(userRepository).isNotNull();
+
+        userRegisterService.execute("test");
     }
 }
