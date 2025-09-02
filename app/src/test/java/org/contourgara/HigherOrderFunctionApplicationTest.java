@@ -18,6 +18,6 @@ class HigherOrderFunctionApplicationTest {
         // assert
         assertThat(userRepository).isNotNull();
 
-        userRegisterService.execute("test");
+        userRegisterService.execute("gara");
     }
 }
